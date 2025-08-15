@@ -1,0 +1,16 @@
+﻿node_modules/
+dist/
+build/
+.vite/
+.env
+.env.*
+npm-debug.log*
+yarn*.log*
+.pnpm-debug.log*
+.eslintcache
+coverage/
+.tmp/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
